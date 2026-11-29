@@ -65,7 +65,16 @@ Projects are ordered from the simplest (LVL1) to the most advanced (LVL3).
 |2| In comming... | 
 |3| In comming... 
 # Repository Structure 
-
+```
+Projects/
+├── Python/
+│   └── LVL1/
+│          └── virtual-pet/
+│                ├── README.md
+│                └── main.py
+├── niveau-2/
+└── README.md
+```
 Each project has is own READ ME, explaining what it does, how to run it and what I learned. 
 
 ## Author 
