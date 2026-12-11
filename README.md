@@ -22,7 +22,7 @@ Projects are ordered from the simplest (LVL1) to the most advanced (LVL3).
 ## WebDev 
 | Level | Focus | Projects | Status |
 |---|---|---|---|
-|1|In comming... | 
+|1|Basics (HTML structure, CSS styling, layout) | [The Hungry Owl] – restaurant website | In Progress 🚧 |
 |1| In comming... | 
 |2| In comming...| 
 |2| In comming... | 
