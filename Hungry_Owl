@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="fr">
+    <head>
+        <meta charset="UTF-8">
+        <link rel="stylesheet" href="style.css">
+        <link href="" rel="stylesheet"> <!--Import font -->
+        <title>Restaurant Website</title>
+    </head>
+	
+	<body>
+		<header id="principal_header">
+		<div class="headerbox"></div>
+		<p id="title"> The hungry Owl </p> 
+		<button class="button"> Menu </button>
+		<button class="button"> Reservation </button>
+		<button class="button"> About us </button>
+		</header>
+		
+		<main>
+		<img src="" id="mainlogo">
+		<img src="HTML\img\BG restaurant.jpg" alt="imgbackground" class="imgbackground">
+		</main>
+	</body>
+	</html>
