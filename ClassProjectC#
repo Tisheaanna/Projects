@@ -1,0 +1,24 @@
+//Indiquer à l'utilisateur : entrez la longueur
+Console.WriteLine("Veuillez saisir la longueur");
+
+//LIRE LA LONGUEUR
+string saisielongueur = Console.ReadLine() ?? "N/A"; //Je créer une variable chaine de caractere affecter realine si nul, afficher "".
+
+//Convertir la saisie en entier
+int longueur = int.Parse(saisielongueur);
+
+
+//show: entrer width
+Console.WriteLine("Veuillez saisir la largeur");
+
+//read width (string)
+string saisielargeur = Console.ReadLine() ?? "N/A";
+
+// convert into integrer (int) ou entier en français (int.parce)
+int largeur = int.Parse(saisielargeur);
+
+//Effectuer le caclule de surface 
+int resultat = longueur * largeur;
+
+//afficher le résultat 
+Console.WriteLine($"La surface est de {resultat}cm.");
