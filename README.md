@@ -1,81 +1,80 @@
-# Validation skills Projects 👾
+<div align="center">
 
-In this repository, you'll find a collection of projects, written entirely by myself, without any IA assistance. The goal is to validate my language skills step by step, from the basics to a junior developer level.
+<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=18&pause=1200&color=F778BA&center=true&vCenter=true&width=600&lines=Skill+Validation+Projects+%F0%9F%91%BE;No+AI%2C+just+me+%F0%9F%92%97;From+LVL1+to+LVL3+%E2%9C%A8" alt="Typing intro" />
 
-# One rule : 
-Every line of code is made by myself, with only the official documentation and my own notes. No IA assistant, no code generator. 
+### 🏆 Every line written by me, step by step 🏆
 
-# Road MAP:
-Projects are ordered from the simplest (LVL1) to the most advanced (LVL3). 
+<p>
+  <img src="https://img.shields.io/badge/AI_assistance-none-F778BA?style=for-the-badge" alt="AI assistance: none" />
+  <img src="https://img.shields.io/badge/Projects-3-F06292?style=for-the-badge" alt="Projects: 3" />
+  <img src="https://img.shields.io/badge/Current_level-LVL1-C2185B?style=for-the-badge" alt="Current level: LVL1" />
+</p>
 
-## Python 
+</div>
 
-| Level | Focus | Projects | Status |
+---
+
+## 📜 The rule
+
+Every line of code is written by me, using only the official documentation and my own notes.
+No AI assistant, no code generator.
+
+> 💡 Looking for my learning projects made with an AI tutor? See [Learning_Python](https://github.com/Tisheaanna/Learning_Python), [Learning_Webdev](https://github.com/Tisheaanna/Learning_Webdev) and [Learning_Powershell](https://github.com/Tisheaanna/Learning_Powershell).
+
+## 🗺️ Roadmap
+
+Projects are ordered from the simplest (**LVL1**) to the most advanced (**LVL3**).
+
+### 🐍 Python
+
+| Level | Focus | Project | Status |
 |---|---|---|---|
-|1| Basics (Variables, loops, conditions, functions) | Virtual Pet | In Progress 🚧 |
-|1| Basics + Files (JSON) | To do list | Planned ⌛️|
-|2| Structure (modules, classes, tests) | Snake (Pygame) | Planned ⌛️|
-|2| Structure and automatisation | Log analyzer | Planned ⌛️|
-|3| In comming... 
+| 1 | Basics: variables, loops, conditions, functions | 🐾 [Virtual Pet](Python/LVL1/virtual-pet/) | 🚧 In progress |
+| 1 | Basics + files (JSON) | 📝 To-do list | ⌛ Planned |
+| 2 | Structure: modules, classes, tests | 🐍 Snake (Pygame) | ⌛ Planned |
+| 2 | Structure and automation | 🔍 Log analyzer | ⌛ Planned |
+| 3 | Coming soon | | |
 
+### 🌐 Web development
 
-## WebDev 
-| Level | Focus | Projects | Status |
+| Level | Focus | Project | Status |
 |---|---|---|---|
-|1|Basics (HTML structure, CSS styling, layout) | [The Hungry Owl] – restaurant website | In Progress 🚧 |
-|1| In comming... | 
-|2| In comming...| 
-|2| In comming... | 
-|3| In comming... 
+| 1 | Basics: HTML structure, CSS styling, layout | 🦉 [The Hungry Owl](WebDev/LVL1/hungry-owl/), a restaurant website | 🚧 In progress |
+| 2 | Coming soon | | |
+| 3 | Coming soon | | |
 
-## C 
-| Level | Focus | Projects | Status |
+### 🟣 C#
+
+| Level | Focus | Project | Status |
 |---|---|---|---|
-|1|In comming... | 
-|1| In comming... | 
-|2| In comming...| 
-|2| In comming... | 
-|3| In comming... 
+| 1 | Basics: input, variables, calculations | 📐 [Rectangle area](CSharp/LVL1/rectangle-area/), a console calculator | ✅ Done |
+| 2 | Coming soon | | |
+| 3 | Coming soon | | |
 
-## SQL 
-| Level | Focus | Projects | Status |
-|---|---|---|---|
-|1|In comming... | 
-|1| In comming... | 
-|2| In comming...| 
-|2| In comming... | 
-|3| In comming... 
+### 🌱 Coming later
 
+C · SQL · Java · Game development
 
-## JAVA & C# 
-| Level | Focus | Projects | Status |
-|---|---|---|---|
-|1|In comming... | 
-|1| In comming... | 
-|2| In comming...| 
-|2| In comming... | 
-|3| In comming... 
+## 🧸 Repository structure
 
-## GameDev 
-| Level | Focus | Projects | Status |
-|---|---|---|---|
-|1|In comming... | 
-|1| In comming... | 
-|2| In comming...| 
-|2| In comming... | 
-|3| In comming... 
-# Repository Structure 
-```
-Projects/
-├── Python/
-│   └── LVL1/
-│          └── virtual-pet/
-│                ├── README.md
-│                └── main.py
-├── WebDev (In comming..)/
-└── README.md
-```
-Each project has is own READ ME, explaining what it does, how to run it and what I learned. 
+    Projects/
+    ├── 🐍 Python/
+    │   └── LVL1/
+    │       └── virtual-pet/
+    ├── 🌐 WebDev/
+    │   └── LVL1/
+    │       └── hungry-owl/
+    ├── 🟣 CSharp/
+    │   └── LVL1/
+    │       └── rectangle-area/
+    └── README.md
 
-## Author 
-Made By Anna,   BTS SIO student 💗
+Each project has its own README explaining what it does, how to run it and what I learned.
+
+<div align="center">
+
+---
+
+*Made with 💗 and a lot of coffee by Anna*
+
+</div>
