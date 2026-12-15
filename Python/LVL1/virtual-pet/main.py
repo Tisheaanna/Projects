@@ -1,5 +1,21 @@
 from ast import While
-import time
+import threading
+
+
+#Variables
+Action = ["Feed", "Play", "Sleep", "Clean", "Cuddle", "Give Medicine","Exit","See stats"]
+Mood = ["Happy", "Sad", "Hungry", "Sleepy", "Playful", "Sick", "Bored", "Angry", "Dirty"]
+Moodstats = 100
+Love = 0 
+Hunger = 50
+Sleepiness = 50
+Dirtiness = 0
+
+def hungry():
+    print (f"{Pet_Name} is hungry")
+    
+timer = threading.Timer (3.0, hungry)
+
 
 Player_Name = input(" ✎ Before we start, please, what's your name: ")
 
@@ -91,12 +107,6 @@ print(f"You need to take care of {Pet_Name}! His love for you and his mood will 
 print ("                       Let's Try. Give him a treat and see how he reacts!")
 print("╚══════════════════════════════════════════════════════•●•════════════════════════════════════════════════════╝")
 
-Action = ["Feed", "Play", "Sleep", "Clean", "Cuddle", "Give Medicine","Exit"]
-Mood = ["Happy", "Sad", "Hungry", "Sleepy", "Playful", "Sick", "Bored", "Angry", "Dirty"]
-Love = 0 
-Hunger = 50
-Sleepiness = 50
-Dirtiness = 0
 
 while Action != "Exit" :
     Action = input(" What do you want to do? : ")
@@ -107,7 +117,6 @@ while Action != "Exit" :
         print( "                            ✖ Invalid choice ✖ " )
         print("                         Please choose a valid action...")
         print("╚════════════════════════════════════•●•══════════════════════════════════╝")
-
 
     if Action == "Feed" or Action=="feed" or Action=="treat" or Action=="Treat":
         print()
@@ -124,8 +133,9 @@ while Action != "Exit" :
         print()
         print("╔════════════════════════════════════•●•══════════════════════════════════╗")
         print(f"                    {Pet_Name} is so happy! He loves you!")
-        Love += 10
+        Love += 8
         Hunger -= 5
+        Dirtiness -= 3
         Mood = "Happy"
         print(f"                    Love: {Love} | Hunger: {Hunger} | Mood: {Mood}")
         print("╚════════════════════════════════════•●•══════════════════════════════════╝")
@@ -173,6 +183,10 @@ while Action != "Exit" :
         print(f"                    Love: {Love} | Hunger: {Hunger} | Mood: {Mood}")
         print("╚════════════════════════════════════•●•══════════════════════════════════╝")
         print()
+
+    if Action == "See stats" or "see stats":
+        print (f" Mood: {Mood}  |  Love: {Love} | Hunger: {Hunger} | Dirtyness: {Dirtiness} | Sleepiness: {Sleepiness}  ")
+
 
 else:
     print()
