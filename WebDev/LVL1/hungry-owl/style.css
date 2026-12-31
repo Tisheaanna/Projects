@@ -8,27 +8,46 @@
 	--graybrown: #5A4F45;
 }
 
-p{
-	margin: 0%;
-}
 
 body{
 	background-image:  linear-gradient(190deg, rgba(20,17,15,0.9) 1%, rgba(20,17,15,0) 15%), url(img/bg-restaurant.jpg);
 	background-size: 100%;
 }
 
-.principal_header nav{
-	
+.principal_header {
+align-items: center;
+display: flex;
 }
 
+#title{
+	margin-right: 20%;
+}
 .button{
-	color : var(--gold);
+	color : var(--cream);
 	background-color: rgba(20,17,15,0);
-	border: none;
-	
-
+	font-family: "Inter";
+	font-size: 80%;
+	border: 2px, solid transparent;
+	margin-right: 7%;
+}
+.button:hover{
+	border-color: var(--gold);
+	border-radius: 10%;
 }
 
+
+.presentation{
+	margin-top: 10%;
+	margin-bottom: 10%;
+}
+
+.finedining{
+	font-family: "Inter";
+	text-transform: uppercase;
+	letter-spacing: 25%;
+	color: var(--gold);
+
+}
 .menu{
 	background-color: var(--brown);
 }
