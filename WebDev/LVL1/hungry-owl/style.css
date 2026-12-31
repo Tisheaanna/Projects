@@ -8,14 +8,27 @@
 	--graybrown: #5A4F45;
 }
 
-
+p{
+	margin: 0%;
+}
 
 body{
+	background-image:  linear-gradient(190deg, rgba(20,17,15,0.9) 1%, rgba(20,17,15,0) 15%), url(img/bg-restaurant.jpg);
+	background-size: 100%;
+}
+
+.principal_header nav{
 	
 }
 
-#principal_header{
+.button{
+	color : var(--gold);
+	background-color: rgba(20,17,15,0);
+	border: none;
+	
 
 }
-.button{
+
+.menu{
+	background-color: var(--brown);
 }
